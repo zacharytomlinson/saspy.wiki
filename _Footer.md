@@ -1,0 +1,1 @@
+This library is brought to you by [Zachary Tomlinson](https://github.com/zacharytomlinson) and [Antonio D'Angelo](https://github.com/well-it-wasnt-me) under [MIT License](https://github.com/zacharytomlinson/saspy/blob/master/LICENSE)
