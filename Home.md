@@ -10,3 +10,4 @@ We hope that on those pages you will find a reply to your questions on how to us
 * [Use of Raspberry](https://github.com/zacharytomlinson/saspy/wiki/1.-Raspberry-Limitation-&-How-to-solve-it)
 * [Covered Machines](https://github.com/zacharytomlinson/saspy/wiki/2.-Machines-Coverage)
 * [How To](https://github.com/zacharytomlinson/saspy/wiki/3.-How-To)
+* [Important To KNOW](https://github.com/zacharytomlinson/saspy/wiki/4.-Important-To-Know)
